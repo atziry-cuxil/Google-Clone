@@ -1,0 +1,188 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(160, 3, 87);
+}
+* {
+    box-sizing: border-box;
+    margin: 0rem;
+}
+.encabezado {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    height: 2rem;
+    border-bottom: 0.2rem solid rgb(243, 243, 219, 0.1);
+    margin-left: 1rem;
+}
+.simbolo {
+    font-size: 1rem;
+    color: black;
+}
+.imagen01 {
+    width: 1rem;
+    height: 1rem;
+}
+.encabezado2 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    height: 4rem;
+}
+.cuadritos {
+    margin-top: 0.5rem;
+    width: 0.3rem;
+    height: 0.3rem;
+    border: 0.1rem solid white;
+    margin: 0.1rem;
+    float: left;
+}
+.cuadritos1 {
+    width: 0.3rem;
+    height: 0.3rem;
+    border: 0.1rem solid white;
+    margin: 0.1rem;
+    clear: left;
+    float: left;
+}
+.cuadritos3 {
+    width: 0.2rem;
+    height: 0.2rem;
+    border: 0.1rem solid rgb(121, 115, 115);
+    margin: 0.1rem;
+    float: left;
+    background-color: black;
+}
+.cuadritos4 {
+    width: 0.2rem;
+    height: 0.2rem;
+    border: 0.1rem solid rgb(121, 115, 115);
+    margin: 0.1rem;
+    background-color: black;
+    clear: left;
+    float: left;
+}
+.palabras-header {
+    font-size: 0.9rem;    
+    float: right;
+    margin: 1rem 0.8rem 0.8rem 0.8rem; 
+    font-weight: 400;
+    color: rgb(54, 50, 50);
+}
+.cromo {
+    width: 2rem;
+    height: 2rem;
+}
+main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h1 {
+    margin-top: 2rem;
+    font-size: 5.5rem;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 0rem;
+}
+.input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: white;
+    border-radius: 5rem;
+    width: 50rem;
+    height: 3rem;
+    border: 0.1rem solid white;
+}
+input {
+    width: 35rem;
+    height: 2.5rem;
+    font-size: 1rem;
+    color: rgb(89, 86, 86);
+    border: none;
+    margin-left: 0.5rem;    
+}
+input:focus {
+    outline: none;
+}
+.imagen {
+    width: 2.1rem;
+    height: 2.5rem;
+    flex-direction: start;
+}
+.titulo {
+    margin: 2rem;
+}
+.iconos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+    width: 40rem;
+    height: 8rem;
+}
+.imagen1 {
+    width: 1rem;
+    height: 1rem;
+    flex-direction: start;
+}
+.imagen3 {
+    width: 2.2rem;
+    height: 2.5rem;
+    flex-direction: start;
+}
+.imagen2 {
+    width: 1rem;
+    height: 1rem;
+}
+button {
+    width: 7rem;
+    height: 2rem;
+    border:none;
+    border-radius: 1.5rem;
+    font-size: 0.8rem;
+}
+.div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 6.5rem;
+    height: 8rem;
+    text-align: center;
+}
+.div2 {
+    margin-bottom: 0.6rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    background-color: rgb(121, 41, 71);
+}
+.tienda {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+.imagenes {
+    padding: 0.7rem;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    background-color: rgb(121, 41, 71);
+}
+p {
+    font-size: 0.8rem;
+    color: white;
+    font-weight: 200;
+}
+
+
